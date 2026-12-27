@@ -266,31 +266,60 @@ main {
 ===================================== */
 
 .announcement-bar {
-  background: var(--black);
-  color: rgba(255, 255, 255, 0.65);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  z-index: 101;
+  width: 100%;
+  background: linear-gradient(90deg, #050505 0%, #14110c 50%, #050505 100%);
+  color: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid rgba(198, 161, 91, 0.35);
+  overflow: hidden;
 }
 
-.announcement-inner {
-  max-width: 1360px;
-  margin: 0 auto;
-  padding: 9px 40px;
+.announcement-marquee {
+  width: 100%;
+  overflow: hidden;
+  padding: 10px 0;
+}
+
+.announcement-track {
+  display: flex;
+  width: max-content;
+  animation: announcement-scroll 44s linear infinite;
+  will-change: transform;
+}
+
+.announcement-group {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  font-size: 9.5px;
+  flex-shrink: 0;
+}
+
+.announcement-item {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  font-family: var(--sans);
+  font-size: 10px;
   font-weight: 400;
-  letter-spacing: 0.28em;
+  letter-spacing: 0.26em;
   text-transform: uppercase;
 }
 
-.announcement-text {
+.announcement-star {
+  margin: 0 22px;
   color: var(--gold-light);
+  font-size: 9px;
+  letter-spacing: 0;
+  opacity: 0.9;
 }
 
-.announcement-side {
-  opacity: 0.75;
+@keyframes announcement-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
 }
 
 .navbar {
@@ -3651,8 +3680,13 @@ main {
 ===================================== */
 
 @media (max-width: 899px) {
-  .announcement-inner {
-    padding: 9px 24px;
+  .announcement-marquee {
+    padding: 9px 0;
+  }
+
+  .announcement-item {
+    font-size: 9.5px;
+    letter-spacing: 0.22em;
   }
 
   .nav-inner {
@@ -3859,15 +3893,17 @@ main {
 ===================================== */
 
 @media (max-width: 599px) {
-  .announcement-inner {
-    justify-content: center;
-    padding: 8px 16px;
-    font-size: 8.5px;
-    letter-spacing: 0.22em;
+  .announcement-marquee {
+    padding: 8px 0;
   }
 
-  .announcement-side {
-    display: none;
+  .announcement-item {
+    font-size: 9px;
+    letter-spacing: 0.18em;
+  }
+
+  .announcement-star {
+    margin: 0 14px;
   }
 
   .nav-inner {
@@ -4538,5 +4574,32 @@ main {
   [data-reveal] {
     opacity: 1;
     transform: none;
+  }
+
+  .announcement-track {
+    animation: none;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    transform: none;
+  }
+
+  .announcement-group {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 2px;
+    padding: 0 12px;
+  }
+
+  .announcement-group[aria-hidden='true'] {
+    display: none;
+  }
+
+  .announcement-item {
+    white-space: normal;
+  }
+
+  .announcement-star {
+    margin: 0 8px;
   }
 }

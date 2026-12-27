@@ -9,6 +9,14 @@ import logo from '../assets/logo.jpeg';
 // phones. Search opens the full catalogue, the account icon opens order
 // tracking and the bag opens the existing cart drawer.
 
+const ANNOUNCEMENTS = [
+  'WELCOME TO BEL FASHION HOUSE | STYLE. QUALITY. YOU.',
+  'DISCOVER YOUR STYLE. ELEVATE YOUR CONFIDENCE.',
+  'EXPLORE OUR LATEST FASHION COLLECTIONS.',
+  'YOUR STYLE, YOUR IDENTITY, YOUR STATEMENT.',
+  'THANK YOU FOR CHOOSING BEL FASHION HOUSE.',
+];
+
 const LINKS = [
   { route: 'home', label: 'Home' },
   { route: 'clothes', label: 'Clothes' },
@@ -65,10 +73,30 @@ function Navbar({ route, cartCount, cartOpen, onCartClick }) {
 
   return (
     <>
-      <div className="announcement-bar">
-        <div className="announcement-inner">
-          <span className="announcement-text">Style. Quality. You.</span>
-          <span className="announcement-side">Curated fashion · Rwanda</span>
+      <div
+        className="announcement-bar"
+        role="region"
+        aria-label="Store announcements"
+      >
+        <div className="announcement-marquee">
+          <div className="announcement-track">
+            {[false, true].map((duplicate) => (
+              <div
+                className="announcement-group"
+                key={duplicate ? 'clone' : 'original'}
+                aria-hidden={duplicate ? 'true' : undefined}
+              >
+                {ANNOUNCEMENTS.map((message) => (
+                  <span className="announcement-item" key={message}>
+                    <span>{message}</span>
+                    <span className="announcement-star" aria-hidden="true">
+                      ✦
+                    </span>
+                  </span>
+                ))}
+              </div>
+            ))}
+          </div>
         </div>
       </div>
 

@@ -46,6 +46,22 @@ import casualWatch from './assets/products/BFH/casual-watch.jpg';
 
 
 // =========================
+// ADDITIONAL PRODUCT PHOTOS (previously unused)
+// =========================
+
+import blackLoafers from './assets/products/BFH/classic- black loafers.jpg';
+import blackTshirt from './assets/products/BFH/classic- black tshirt .jpg';
+import menCrossbodyBag from './assets/products/BFH/classic-men backpack.jpg';
+import roseTrousers from './assets/products/BFH/classic-rose trousers.jpg';
+import zippedBag from './assets/products/BFH/crossbody-zipped bag.jpg';
+import rainJacket from './assets/products/BFH/fashion-rain jacket.jpg';
+import formalBlackShoes from './assets/products/BFH/formal-black shoes.jpg';
+import femaleLeatherShoes from './assets/products/BFH/leather-femaleboots.jpg';
+import blueJeans from './assets/products/BFH/slim-fit- blue jeans.jpg';
+import chocolateTravelBag from './assets/products/BFH/travel-chocolate bag.jpg';
+
+
+// =========================
 // PRODUCT LIST
 // =========================
 
@@ -224,6 +240,99 @@ const products = [
     price: 50000,
     image: casualWatch,
     description: "A simple and stylish watch for everyday wear."
+  },
+
+
+  // ---------- ADDITIONAL PRODUCTS ----------
+
+  {
+    id: 19,
+    name: "Classic Black Loafers",
+    category: "Shoes",
+    price: 50000,
+    image: blackLoafers,
+    description: "Black slip-on loafers for smart and casual outfits."
+  },
+
+  {
+    id: 20,
+    name: "Classic Black T-Shirt",
+    category: "Clothes",
+    price: 18000,
+    image: blackTshirt,
+    description: "A comfortable black T-shirt for everyday wear."
+  },
+
+  {
+    id: 21,
+    name: "Men's Crossbody Bag",
+    category: "Bags",
+    price: 45000,
+    image: menCrossbodyBag,
+    description: "A compact black crossbody bag with an adjustable strap."
+  },
+
+  {
+    id: 22,
+    name: "Classic Rose Trousers",
+    category: "Clothes",
+    price: 40000,
+    image: roseTrousers,
+    description: "Relaxed rose trousers with an elastic waistband for everyday style."
+  },
+
+  {
+    id: 23,
+    name: "Classic Zipped Backpack",
+    category: "Bags",
+    price: 50000,
+    image: zippedBag,
+    description: "A durable zipped backpack with a roomy main compartment."
+  },
+
+  {
+    id: 24,
+    name: "Fashion Rain Jacket",
+    category: "Clothes",
+    price: 60000,
+    image: rainJacket,
+    description: "A hooded rain jacket that adds comfort and style to rainy days."
+  },
+
+  {
+    id: 25,
+    name: "Formal Black Shoes",
+    category: "Shoes",
+    price: 55000,
+    image: formalBlackShoes,
+    description: "Polished black formal shoes for professional and special occasions."
+  },
+
+  {
+    id: 26,
+    name: "Women's Leather Shoes",
+    category: "Shoes",
+    price: 50000,
+    image: femaleLeatherShoes,
+    description: "Elegant pointed leather shoes for women in a soft gold tone."
+  },
+
+  {
+    id: 27,
+    name: "Slim Fit Blue Jeans",
+    category: "Clothes",
+    price: 35000,
+    image: blueJeans,
+    description: "Classic slim fit blue jeans designed for comfort and style."
+  },
+
+  {
+    id: 28,
+    name: "Chocolate Travel Bag",
+    category: "Bags",
+    price: 65000,
+    image: chocolateTravelBag,
+    description: "A spacious brown leather travel bag for trips and weekends."
   }
 
 ];
