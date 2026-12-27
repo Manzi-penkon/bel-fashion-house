@@ -279,10 +279,10 @@ assert(
   JSON.stringify(imgReport.broken)
 );
 assert(
-  'Sport Watch shows branded placeholder (no photo exists)',
+  'all home product cards use real photos (0 placeholders)',
   (await js(
     'document.querySelectorAll(".product-card .image-placeholder").length'
-  )) === 1
+  )) === 0
 );
 
 // =====================================================================
@@ -328,11 +328,11 @@ assert(
   )
 );
 assert(
-  'Watches page: Sport Watch uses placeholder, not broken image',
+  'Watches page: Sport Watch has its image',
   Boolean(
     await js(
       `[...document.querySelectorAll(".product-card")].some((c) =>
-        c.textContent.includes("Sport Watch") && c.querySelector(".image-placeholder"))`
+        c.textContent.includes("Sport Watch") && c.querySelector("img[src*='sport-watch']"))`
     )
   )
 );

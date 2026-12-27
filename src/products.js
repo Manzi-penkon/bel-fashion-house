@@ -43,6 +43,7 @@ import travelBag from './assets/products/BFH/travel-bag.jpg';
 
 import classicWatch from './assets/products/BFH/classic-watch.jpg';
 import casualWatch from './assets/products/BFH/casual-watch.jpg';
+import sportWatch from './assets/products/BFH/sport-watch.jpg';
 
 
 // =========================
@@ -227,9 +228,7 @@ const products = [
     name: "Sport Watch",
     category: "Watches",
     price: 65000,
-    // No sport-watch photo exists in assets yet. `null` = ProductCard renders
-    // a branded "photo coming soon" placeholder instead of a broken image.
-    image: null,
+    image: sportWatch,
     description: "A modern sport watch designed for an active lifestyle."
   },
 
